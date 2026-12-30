@@ -1,0 +1,65 @@
+name: render-ricksclips-style-kit-uji
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "stills atau render"
+        required: true
+        default: "stills"
+      frames:
+        description: "daftar frame stills, pisah koma"
+        required: false
+        default: "30,90,160,230,320,380,470,530,600,660,740,800,870,940,1010,1080,1150,1220,1290,1360,1430,1500,1570,1640,1710,1780,1850,1920,1990"
+      total:
+        description: "total frame render penuh"
+        required: false
+        default: "2014"
+jobs:
+  stills:
+    if: inputs.mode == 'stills'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm init -y >/dev/null && npm i --no-audit --no-fund puppeteer-core @puppeteer/browsers
+      - id: chrome
+        run: echo "path=$(npx @puppeteer/browsers install chrome@stable | awk '{print $2}')" >> $GITHUB_OUTPUT
+      - run: CHROME=${{ steps.chrome.outputs.path }} node tools/render.mjs stills "${{ inputs.frames }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stills
+          path: stills/
+  render:
+    if: inputs.mode == 'render'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: FedericoCarboni/setup-ffmpeg@v3
+      - run: npm init -y >/dev/null && npm i --no-audit --no-fund puppeteer-core @puppeteer/browsers
+      - id: chrome
+        run: echo "path=$(npx @puppeteer/browsers install chrome@stable | awk '{print $2}')" >> $GITHUB_OUTPUT
+      - id: win
+        run: |
+          TOTAL=${{ inputs.total }}; JOB=${{ matrix.job }}
+          PER=$(( (TOTAL + 19) / 20 )); FROM=$(( JOB * PER )); TO=$(( FROM + PER ))
+          if [ $TO -gt $TOTAL ]; then TO=$TOTAL; fi
+          echo "from=$FROM" >> $GITHUB_OUTPUT; echo "to=$TO" >> $GITHUB_OUTPUT
+          echo "window [$FROM,$TO) of $TOTAL"
+      - run: CHROME=${{ steps.chrome.outputs.path }} node tools/render.mjs frames "${{ steps.win.outputs.from }}-${{ steps.win.outputs.to }}"
+      - run: |
+          ls frames | wc -l
+          ffmpeg -y -loglevel error -framerate 30 -start_number ${{ steps.win.outputs.from }} -i frames/f%05d.jpg -c:v libx264 -pix_fmt yuv420p -crf 17 -preset medium chunk.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 chunk.mp4; ls -lh chunk.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ steps.win.outputs.from }}-${{ steps.win.outputs.to }}
+          path: chunk.mp4

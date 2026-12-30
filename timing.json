@@ -1,0 +1,1006 @@
+{
+ "sentences": [
+  {
+   "i": 0,
+   "scene": 0,
+   "text": "Di musim kemarau, Ibu Wati menjual air hujan, lima ratus rupiah segayung.",
+   "start": 0.25,
+   "dur": 5.69,
+   "words": [
+    {
+     "w": "Di",
+     "s": 0.25,
+     "e": 0.509
+    },
+    {
+     "w": "musim",
+     "s": 0.509,
+     "e": 0.989
+    },
+    {
+     "w": "kemarau",
+     "s": 0.989,
+     "e": 1.617
+    },
+    {
+     "w": "Ibu",
+     "s": 1.617,
+     "e": 1.95
+    },
+    {
+     "w": "Wati",
+     "s": 1.95,
+     "e": 2.356
+    },
+    {
+     "w": "menjual",
+     "s": 2.356,
+     "e": 2.984
+    },
+    {
+     "w": "air",
+     "s": 2.984,
+     "e": 3.317
+    },
+    {
+     "w": "hujan",
+     "s": 3.317,
+     "e": 3.797
+    },
+    {
+     "w": "lima",
+     "s": 3.797,
+     "e": 4.203
+    },
+    {
+     "w": "ratus",
+     "s": 4.203,
+     "e": 4.684
+    },
+    {
+     "w": "rupiah",
+     "s": 4.684,
+     "e": 5.238
+    },
+    {
+     "w": "segayung",
+     "s": 5.238,
+     "e": 5.94
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "scene": 0,
+   "text": "Padahal hujan terakhir turun tiga bulan lalu, dan sumur kampung sudah kering kerontang.",
+   "start": 6.06,
+   "dur": 6.58,
+   "words": [
+    {
+     "w": "Padahal",
+     "s": 6.06,
+     "e": 6.665
+    },
+    {
+     "w": "hujan",
+     "s": 6.665,
+     "e": 7.127
+    },
+    {
+     "w": "terakhir",
+     "s": 7.127,
+     "e": 7.803
+    },
+    {
+     "w": "turun",
+     "s": 7.803,
+     "e": 8.265
+    },
+    {
+     "w": "tiga",
+     "s": 8.265,
+     "e": 8.656
+    },
+    {
+     "w": "bulan",
+     "s": 8.656,
+     "e": 9.119
+    },
+    {
+     "w": "lalu",
+     "s": 9.119,
+     "e": 9.51
+    },
+    {
+     "w": "dan",
+     "s": 9.51,
+     "e": 9.83
+    },
+    {
+     "w": "sumur",
+     "s": 9.83,
+     "e": 10.293
+    },
+    {
+     "w": "kampung",
+     "s": 10.293,
+     "e": 10.897
+    },
+    {
+     "w": "sudah",
+     "s": 10.897,
+     "e": 11.36
+    },
+    {
+     "w": "kering",
+     "s": 11.36,
+     "e": 11.893
+    },
+    {
+     "w": "kerontang",
+     "s": 11.893,
+     "e": 12.64
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "scene": 1,
+   "text": "Begini caranya. Tiap subuh, Wati membuka gentong raksasa di belakang rumahnya.",
+   "start": 12.76,
+   "dur": 5.84,
+   "words": [
+    {
+     "w": "Begini",
+     "s": 12.76,
+     "e": 13.297
+    },
+    {
+     "w": "caranya",
+     "s": 13.297,
+     "e": 13.907
+    },
+    {
+     "w": "Tiap",
+     "s": 13.907,
+     "e": 14.301
+    },
+    {
+     "w": "subuh",
+     "s": 14.301,
+     "e": 14.766
+    },
+    {
+     "w": "Wati",
+     "s": 14.766,
+     "e": 15.16
+    },
+    {
+     "w": "membuka",
+     "s": 15.16,
+     "e": 15.77
+    },
+    {
+     "w": "gentong",
+     "s": 15.77,
+     "e": 16.379
+    },
+    {
+     "w": "raksasa",
+     "s": 16.379,
+     "e": 16.988
+    },
+    {
+     "w": "di",
+     "s": 16.988,
+     "e": 17.239
+    },
+    {
+     "w": "belakang",
+     "s": 17.239,
+     "e": 17.919
+    },
+    {
+     "w": "rumahnya",
+     "s": 17.919,
+     "e": 18.6
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "scene": 1,
+   "text": "Airnya bening, dingin, dan tidak pernah berkurang, walau diambil seratus gayung.",
+   "start": 18.72,
+   "dur": 6.48,
+   "words": [
+    {
+     "w": "Airnya",
+     "s": 18.72,
+     "e": 19.309
+    },
+    {
+     "w": "bening",
+     "s": 19.309,
+     "e": 19.898
+    },
+    {
+     "w": "dingin",
+     "s": 19.898,
+     "e": 20.487
+    },
+    {
+     "w": "dan",
+     "s": 20.487,
+     "e": 20.841
+    },
+    {
+     "w": "tidak",
+     "s": 20.841,
+     "e": 21.351
+    },
+    {
+     "w": "pernah",
+     "s": 21.351,
+     "e": 21.94
+    },
+    {
+     "w": "berkurang",
+     "s": 21.94,
+     "e": 22.765
+    },
+    {
+     "w": "walau",
+     "s": 22.765,
+     "e": 23.276
+    },
+    {
+     "w": "diambil",
+     "s": 23.276,
+     "e": 23.943
+    },
+    {
+     "w": "seratus",
+     "s": 23.943,
+     "e": 24.611
+    },
+    {
+     "w": "gayung",
+     "s": 24.611,
+     "e": 25.2
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "scene": 2,
+   "text": "Tetangga awalnya tertawa. Air hujan kok dijual, Ti? Itu namanya jualan langit!",
+   "start": 25.32,
+   "dur": 5.94,
+   "words": [
+    {
+     "w": "Tetangga",
+     "s": 25.32,
+     "e": 26.017
+    },
+    {
+     "w": "awalnya",
+     "s": 26.017,
+     "e": 26.64
+    },
+    {
+     "w": "tertawa",
+     "s": 26.64,
+     "e": 27.263
+    },
+    {
+     "w": "Air",
+     "s": 27.263,
+     "e": 27.593
+    },
+    {
+     "w": "hujan",
+     "s": 27.593,
+     "e": 28.07
+    },
+    {
+     "w": "kok",
+     "s": 28.07,
+     "e": 28.4
+    },
+    {
+     "w": "dijual",
+     "s": 28.4,
+     "e": 28.95
+    },
+    {
+     "w": "Ti",
+     "s": 28.95,
+     "e": 29.207
+    },
+    {
+     "w": "Itu",
+     "s": 29.207,
+     "e": 29.537
+    },
+    {
+     "w": "namanya",
+     "s": 29.537,
+     "e": 30.16
+    },
+    {
+     "w": "jualan",
+     "s": 30.16,
+     "e": 30.71
+    },
+    {
+     "w": "langit",
+     "s": 30.71,
+     "e": 31.26
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "scene": 2,
+   "text": "Tapi seminggu kemudian, antrean pembeli memanjang sampai ke ujung gang.",
+   "start": 31.38,
+   "dur": 5.65,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 31.38,
+     "e": 31.794
+    },
+    {
+     "w": "seminggu",
+     "s": 31.794,
+     "e": 32.51
+    },
+    {
+     "w": "kemudian",
+     "s": 32.51,
+     "e": 33.226
+    },
+    {
+     "w": "antrean",
+     "s": 33.226,
+     "e": 33.866
+    },
+    {
+     "w": "pembeli",
+     "s": 33.866,
+     "e": 34.506
+    },
+    {
+     "w": "memanjang",
+     "s": 34.506,
+     "e": 35.297
+    },
+    {
+     "w": "sampai",
+     "s": 35.297,
+     "e": 35.862
+    },
+    {
+     "w": "ke",
+     "s": 35.862,
+     "e": 36.126
+    },
+    {
+     "w": "ujung",
+     "s": 36.126,
+     "e": 36.616
+    },
+    {
+     "w": "gang",
+     "s": 36.616,
+     "e": 37.03
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "scene": 3,
+   "text": "Wati sampai menyewa gerobak, dan penghasilannya naik tiga kali lipat dalam sebulan.",
+   "start": 37.15,
+   "dur": 6.18,
+   "words": [
+    {
+     "w": "Wati",
+     "s": 37.15,
+     "e": 37.536
+    },
+    {
+     "w": "sampai",
+     "s": 37.536,
+     "e": 38.063
+    },
+    {
+     "w": "menyewa",
+     "s": 38.063,
+     "e": 38.66
+    },
+    {
+     "w": "gerobak",
+     "s": 38.66,
+     "e": 39.257
+    },
+    {
+     "w": "dan",
+     "s": 39.257,
+     "e": 39.573
+    },
+    {
+     "w": "penghasilannya",
+     "s": 39.573,
+     "e": 40.661
+    },
+    {
+     "w": "naik",
+     "s": 40.661,
+     "e": 41.048
+    },
+    {
+     "w": "tiga",
+     "s": 41.048,
+     "e": 41.434
+    },
+    {
+     "w": "kali",
+     "s": 41.434,
+     "e": 41.82
+    },
+    {
+     "w": "lipat",
+     "s": 41.82,
+     "e": 42.277
+    },
+    {
+     "w": "dalam",
+     "s": 42.277,
+     "e": 42.733
+    },
+    {
+     "w": "sebulan",
+     "s": 42.733,
+     "e": 43.33
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "scene": 3,
+   "text": "Pak RT mulai curiga. Jangan-jangan gentongmu nyambung ke danau!",
+   "start": 43.45,
+   "dur": 5.45,
+   "words": [
+    {
+     "w": "Pak",
+     "s": 43.45,
+     "e": 43.819
+    },
+    {
+     "w": "RT",
+     "s": 43.819,
+     "e": 44.106
+    },
+    {
+     "w": "mulai",
+     "s": 44.106,
+     "e": 44.638
+    },
+    {
+     "w": "curiga",
+     "s": 44.638,
+     "e": 45.253
+    },
+    {
+     "w": "Jangan-jangan",
+     "s": 45.253,
+     "e": 46.441
+    },
+    {
+     "w": "gentongmu",
+     "s": 46.441,
+     "e": 47.302
+    },
+    {
+     "w": "nyambung",
+     "s": 47.302,
+     "e": 48.08
+    },
+    {
+     "w": "ke",
+     "s": 48.08,
+     "e": 48.367
+    },
+    {
+     "w": "danau",
+     "s": 48.367,
+     "e": 48.9
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "scene": 4,
+   "text": "Malam itu Pak RT mengintip dari atas pohon mangga, membawa senter dan teropong.",
+   "start": 49.02,
+   "dur": 5.66,
+   "words": [
+    {
+     "w": "Malam",
+     "s": 49.02,
+     "e": 49.455
+    },
+    {
+     "w": "itu",
+     "s": 49.455,
+     "e": 49.757
+    },
+    {
+     "w": "Pak",
+     "s": 49.757,
+     "e": 50.058
+    },
+    {
+     "w": "RT",
+     "s": 50.058,
+     "e": 50.293
+    },
+    {
+     "w": "mengintip",
+     "s": 50.293,
+     "e": 50.996
+    },
+    {
+     "w": "dari",
+     "s": 50.996,
+     "e": 51.364
+    },
+    {
+     "w": "atas",
+     "s": 51.364,
+     "e": 51.733
+    },
+    {
+     "w": "pohon",
+     "s": 51.733,
+     "e": 52.168
+    },
+    {
+     "w": "mangga",
+     "s": 52.168,
+     "e": 52.671
+    },
+    {
+     "w": "membawa",
+     "s": 52.671,
+     "e": 53.24
+    },
+    {
+     "w": "senter",
+     "s": 53.24,
+     "e": 53.742
+    },
+    {
+     "w": "dan",
+     "s": 53.742,
+     "e": 54.044
+    },
+    {
+     "w": "teropong",
+     "s": 54.044,
+     "e": 54.68
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "scene": 4,
+   "text": "Ternyata, talang rumah Wati menyambung ke tangki air tetangga sebelah yang bocor!",
+   "start": 54.8,
+   "dur": 5.25,
+   "words": [
+    {
+     "w": "Ternyata",
+     "s": 54.8,
+     "e": 55.38
+    },
+    {
+     "w": "talang",
+     "s": 55.38,
+     "e": 55.838
+    },
+    {
+     "w": "rumah",
+     "s": 55.838,
+     "e": 56.235
+    },
+    {
+     "w": "Wati",
+     "s": 56.235,
+     "e": 56.57
+    },
+    {
+     "w": "menyambung",
+     "s": 56.57,
+     "e": 57.272
+    },
+    {
+     "w": "ke",
+     "s": 57.272,
+     "e": 57.486
+    },
+    {
+     "w": "tangki",
+     "s": 57.486,
+     "e": 57.944
+    },
+    {
+     "w": "air",
+     "s": 57.944,
+     "e": 58.219
+    },
+    {
+     "w": "tetangga",
+     "s": 58.219,
+     "e": 58.799
+    },
+    {
+     "w": "sebelah",
+     "s": 58.799,
+     "e": 59.317
+    },
+    {
+     "w": "yang",
+     "s": 59.317,
+     "e": 59.653
+    },
+    {
+     "w": "bocor",
+     "s": 59.653,
+     "e": 60.05
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "scene": 5,
+   "text": "Wati kaget, lalu tertawa. Selama ini dia menjual air yang bukan miliknya.",
+   "start": 60.17,
+   "dur": 6.32,
+   "words": [
+    {
+     "w": "Wati",
+     "s": 60.17,
+     "e": 60.621
+    },
+    {
+     "w": "kaget",
+     "s": 60.621,
+     "e": 61.155
+    },
+    {
+     "w": "lalu",
+     "s": 61.155,
+     "e": 61.606
+    },
+    {
+     "w": "tertawa",
+     "s": 61.606,
+     "e": 62.304
+    },
+    {
+     "w": "Selama",
+     "s": 62.304,
+     "e": 62.92
+    },
+    {
+     "w": "ini",
+     "s": 62.92,
+     "e": 63.289
+    },
+    {
+     "w": "dia",
+     "s": 63.289,
+     "e": 63.658
+    },
+    {
+     "w": "menjual",
+     "s": 63.658,
+     "e": 64.356
+    },
+    {
+     "w": "air",
+     "s": 64.356,
+     "e": 64.725
+    },
+    {
+     "w": "yang",
+     "s": 64.725,
+     "e": 65.177
+    },
+    {
+     "w": "bukan",
+     "s": 65.177,
+     "e": 65.71
+    },
+    {
+     "w": "miliknya",
+     "s": 65.71,
+     "e": 66.49
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "scene": 5,
+   "text": "Besoknya, Wati mengembalikan semua uang pembeli, plus bonus segayung gratis.",
+   "start": 66.61,
+   "dur": 6.46,
+   "words": [
+    {
+     "w": "Besoknya",
+     "s": 66.61,
+     "e": 67.387
+    },
+    {
+     "w": "Wati",
+     "s": 67.387,
+     "e": 67.837
+    },
+    {
+     "w": "mengembalikan",
+     "s": 67.837,
+     "e": 69.022
+    },
+    {
+     "w": "semua",
+     "s": 69.022,
+     "e": 69.554
+    },
+    {
+     "w": "uang",
+     "s": 69.554,
+     "e": 70.004
+    },
+    {
+     "w": "pembeli",
+     "s": 70.004,
+     "e": 70.699
+    },
+    {
+     "w": "plus",
+     "s": 70.699,
+     "e": 71.148
+    },
+    {
+     "w": "bonus",
+     "s": 71.148,
+     "e": 71.68
+    },
+    {
+     "w": "segayung",
+     "s": 71.68,
+     "e": 72.457
+    },
+    {
+     "w": "gratis",
+     "s": 72.457,
+     "e": 73.07
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "scene": 6,
+   "text": "Anehnya, malam itu hujan beneran turun, deras sekali, untuk pertama kalinya.",
+   "start": 73.19,
+   "dur": 7.19,
+   "words": [
+    {
+     "w": "Anehnya",
+     "s": 73.19,
+     "e": 73.969
+    },
+    {
+     "w": "malam",
+     "s": 73.969,
+     "e": 74.564
+    },
+    {
+     "w": "itu",
+     "s": 74.564,
+     "e": 74.976
+    },
+    {
+     "w": "hujan",
+     "s": 74.976,
+     "e": 75.571
+    },
+    {
+     "w": "beneran",
+     "s": 75.571,
+     "e": 76.35
+    },
+    {
+     "w": "turun",
+     "s": 76.35,
+     "e": 76.945
+    },
+    {
+     "w": "deras",
+     "s": 76.945,
+     "e": 77.541
+    },
+    {
+     "w": "sekali",
+     "s": 77.541,
+     "e": 78.228
+    },
+    {
+     "w": "untuk",
+     "s": 78.228,
+     "e": 78.823
+    },
+    {
+     "w": "pertama",
+     "s": 78.823,
+     "e": 79.601
+    },
+    {
+     "w": "kalinya",
+     "s": 79.601,
+     "e": 80.38
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "scene": 6,
+   "text": "Warga menari di jalanan, dan gentong Wati penuh lagi dalam semalam.",
+   "start": 80.5,
+   "dur": 5.07,
+   "words": [
+    {
+     "w": "Warga",
+     "s": 80.5,
+     "e": 80.961
+    },
+    {
+     "w": "menari",
+     "s": 80.961,
+     "e": 81.493
+    },
+    {
+     "w": "di",
+     "s": 81.493,
+     "e": 81.741
+    },
+    {
+     "w": "jalanan",
+     "s": 81.741,
+     "e": 82.344
+    },
+    {
+     "w": "dan",
+     "s": 82.344,
+     "e": 82.663
+    },
+    {
+     "w": "gentong",
+     "s": 82.663,
+     "e": 83.265
+    },
+    {
+     "w": "Wati",
+     "s": 83.265,
+     "e": 83.655
+    },
+    {
+     "w": "penuh",
+     "s": 83.655,
+     "e": 84.116
+    },
+    {
+     "w": "lagi",
+     "s": 84.116,
+     "e": 84.506
+    },
+    {
+     "w": "dalam",
+     "s": 84.506,
+     "e": 84.967
+    },
+    {
+     "w": "semalam",
+     "s": 84.967,
+     "e": 85.57
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "scene": 0,
+   "text": "Sejak hari itu Wati menjual es teh. Air hujan, katanya, biar langit yang urus.",
+   "start": 85.69,
+   "dur": 6.33,
+   "words": [
+    {
+     "w": "Sejak",
+     "s": 85.69,
+     "e": 86.192
+    },
+    {
+     "w": "hari",
+     "s": 86.192,
+     "e": 86.616
+    },
+    {
+     "w": "itu",
+     "s": 86.616,
+     "e": 86.964
+    },
+    {
+     "w": "Wati",
+     "s": 86.964,
+     "e": 87.388
+    },
+    {
+     "w": "menjual",
+     "s": 87.388,
+     "e": 88.044
+    },
+    {
+     "w": "es",
+     "s": 88.044,
+     "e": 88.315
+    },
+    {
+     "w": "teh",
+     "s": 88.315,
+     "e": 88.662
+    },
+    {
+     "w": "Air",
+     "s": 88.662,
+     "e": 89.009
+    },
+    {
+     "w": "hujan",
+     "s": 89.009,
+     "e": 89.511
+    },
+    {
+     "w": "katanya",
+     "s": 89.511,
+     "e": 90.167
+    },
+    {
+     "w": "biar",
+     "s": 90.167,
+     "e": 90.592
+    },
+    {
+     "w": "langit",
+     "s": 90.592,
+     "e": 91.171
+    },
+    {
+     "w": "yang",
+     "s": 91.171,
+     "e": 91.595
+    },
+    {
+     "w": "urus",
+     "s": 91.595,
+     "e": 92.02
+    }
+   ]
+  }
+ ],
+ "total": 92.64,
+ "frames": 2779
+}
