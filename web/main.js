@@ -304,7 +304,7 @@ rumah(-24.5, -8.2, 5.4, 4.6, 3.2, MAT.dindingHijau, MAT.genteng, -0.05, { teras:
 }
 pohon(-37.5, -2.5, 1.15, true); pohon(-25.8, -4.2, 0.95, true); pisang(-38.6, -5.5, 0.9);
 jemuran(-36.8, -4.6, 0.25); potBunga(-30.2, -3.4); potBunga(-35.8, -3.2, 1.2); ayam(-29.6, 1.6, 0.7); ayam(-35.2, 1.9, -0.9);
-motor(-26.4, 2.6, 0.12);
+motor(-23.6, 0.4, 0.12);
 
 // ================= ZONA 1: belakang rumah, gentong raksasa (x=-16) =================
 rumah(-17, -8, 7, 5, 3.6, MAT.dindingKrem, MAT.genteng, 0, { antena: true });
@@ -387,7 +387,7 @@ pipa([36.2, 4.75, -5.1], [33.9, 4.48, -5.5], 0.055); // pipa toren bocor nyambun
   add(cyl(0.24, 0.19, 0.4, 11), MAT.plastikMerah, 34.1, 0.2, -4.55, world);
 }
 const beam = add(new THREE.ConeGeometry(0.55, 3.4, 18, 1, true),
-  new THREE.MeshBasicMaterial({ color: 0xffe9a8, transparent: true, opacity: 0.16, depthWrite: false, side: THREE.DoubleSide, fog: false }), 30.2, 2.5, -0.4, world, { cast: false });
+  new THREE.MeshBasicMaterial({ color: 0xffe9a8, transparent: true, opacity: 0.0, depthWrite: false, side: THREE.DoubleSide, fog: false }), 30.2, 2.5, -0.4, world, { cast: false });
 beam.rotation.z = 1.15; beam.rotation.x = 0.25; beam.userData.ndSkip = true; beam.visible = false;
 pisang(27.4, -3.6, 1.0); potBunga(33.8, -3.2); jemuran(35.2, -5.2, 0.3); ayam(28.4, 1.2, 0.4);
 

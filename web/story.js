@@ -44,15 +44,15 @@ const CAM = {
   s4a: [[2.6, 1.9, 5.4], [0.2, 1.4, -1.2], 42, [3.2, 2.2, 6.6], [-0.2, 1.35, -1.4], 44],
   s4b: [[-3.4, 2.4, 7.0], [0.4, 1.35, -1.4], 45, [-2.6, 2.1, 8.0], [0.8, 1.3, -1.6], 46],
   s5a: [[4.8, 2.8, 9.5], [-0.6, 1.2, -1.2], 47, [3.6, 2.5, 10.5], [-1.2, 1.15, -1.4], 47],
-  s5b: [[-5.2, 2.2, 8.6], [0.6, 1.2, -1.4], 46, [-4.2, 2.6, 9.6], [1.2, 1.15, -1.6], 47],
+  s5b: [[-5.6,2.2,9.0],[1.4,1.2,-1.4],47,[-4.8,2.6,10.0],[1.9,1.15,-1.6],47],
   s6a: [[19.8,2.3,8.2],[15.6,1.45,-0.2],46,[19.0,2.6,9.2],[15.2,1.4,-0.4],47],
-  s6b: [[11.6,2.6,9.2],[16.4,1.4,-0.4],47,[12.4,2.3,10.0],[16.8,1.35,-0.6],47],
+  s6b: [[11.6,2.6,9.2],[15.6,1.4,-0.4],47,[12.2,2.3,10.0],[15.9,1.35,-0.6],47],
   s7a: [[20.2,2.2,7.6],[16.9,1.45,-1.2],46,[19.6,2.5,8.6],[16.8,1.4,-1.4],47],
   s7b: [[13.8,2.2,8.2],[17.2,1.45,-1.2],46,[14.6,2.6,9.2],[17.4,1.4,-1.6],47],
   s8a: [[36.2,3.2,9.0],[31.4,2.3,-1.2],47,[35.4,3.0,10.0],[31.2,2.2,-1.4],47],
   s8b: [[27.2,2.8,9.4],[31.8,2.3,-1.4],47,[28.0,3.1,10.4],[32.0,2.2,-1.6],47],
-  s9a: [[37.4,3.4,9.6],[33.6,3.0,-4.2],48,[36.6,3.1,10.6],[33.4,2.9,-4.4],48],
-  s9b: [[29.6,2.8,10.2],[34.0,2.9,-4.4],48,[30.4,3.1,11.2],[34.2,2.8,-4.6],48],
+  s9a: [[36.8,3.4,11.4],[33.0,2.9,-3.6],48,[36.0,3.1,12.2],[32.9,2.8,-3.8],48],
+  s9b: [[29.2,2.8,11.8],[33.4,2.8,-3.8],48,[30.0,3.1,12.6],[33.6,2.7,-4.0],48],
   s10a: [[50.4, 1.9, 4.8], [48.0, 1.5, -1.4], 41, [49.8, 2.2, 6.0], [47.9, 1.45, -1.5], 43],
   s10b: [[45.6, 2.4, 7.2], [48.2, 1.4, -1.5], 45, [46.4, 2.1, 8.2], [48.4, 1.35, -1.7], 46],
   s11a: [[50.8, 2.6, 8.4], [47.6, 1.3, -1.4], 46, [49.8, 2.3, 9.4], [47.2, 1.25, -1.6], 47],
@@ -116,9 +116,9 @@ export const actorsAt = (f, T) => {
   const put = (who, o, pos, extra) => out.push(A(T, who, { seed: who.length * 3 + i, blink: blinkAt(f, who.length + i), ...o }, pos, extra));
   switch (i) {
     case 0: // hook: Wati jualan air hujan
-      put('wati', { expr: 'grin', R: { a: 'point', b: 'wave', t: q(ramp(f, SENT[0] + 60, SENT[0] + 85)) }, L: 'hip', look: 0.4, headTilt: sway(f, 1) }, [-32.9, bob(f, 1), -2.3]);
+      put('wati', { expr: 'grin', R: { a: 'point', b: 'wave', t: q(ramp(f, SENT[0] + 60, SENT[0] + 85)) }, L: 'hip', look: 0.4, headTilt: sway(f, 1) }, [-33.9, bob(f, 1), -0.3]);
       put('ibu1', { expr: f > SENT[0] + 70 ? 'shock' : 'smile', R: 'holdUp', propR: 'coin', L: 'hang', look: -0.5 }, [-30.9, 0, 0.1]);
-      put('anak', { expr: 'grin', R: 'wave', L: 'hang', look: -0.3 }, [-34.3, bob(f, 5, 0.05), 0.3], { s: 0.92 });
+      put('anak', { expr: 'grin', R: 'wave', L: 'hang', look: -0.3 }, [-31.8, bob(f, 5, 0.05), 1.0], { s: 0.92 });
       put('bapak1', { expr: 'neutral', L: 'hip', R: 'hang', look: 0.3 }, [-29.7, 0, -1.6]);
       break;
     case 1: // sumur kering
@@ -133,7 +133,7 @@ export const actorsAt = (f, T) => {
       break;
     case 3: // air bening tidak berkurang
       put('wati', { expr: 'beam', R: 'holdUp', propR: 'coin', L: 'wave', look: 0.2, headTilt: sway(f, 3) }, [-14.8, bob(f, 3, 0.04), -0.6]);
-      put('ibu1', { expr: 'shock', L: 'mouth', R: 'mouth', look: -0.6 }, [-17.8, bob(f, 4, 0.02), -0.2]);
+      put('ibu1', { expr: 'shock', L: 'mouth', R: 'mouth', look: -0.6 }, [-17.3, bob(f, 4, 0.02), 0.5]);
       put('bapak1', { expr: 'grin', R: 'thumb', L: 'hip', look: -0.3 }, [-18.9, 0, -1.8]);
       break;
     case 4: // tetangga tertawa
@@ -164,11 +164,11 @@ export const actorsAt = (f, T) => {
       put('ibu2', { expr: 'shock', L: 'mouth', R: 'hang', look: 0.4 }, [18.9, 0, -2.3]);
       break;
     case 8: // Pak RT ngintip pohon mangga
-      put('pakrt', { pose: 'sit', expr: 'think', R: 'point', L: 'holdUp', propL: 'magnifier', look: -0.7, headTilt: 6 }, [30.7, 2.55, 0.15], { ground: 2.55 });
+      put('pakrt', { pose: 'sit', expr: 'think', R: 'point', L: 'holdUp', propL: 'magnifier', look: -0.7, headTilt: 6 }, [31.8, 2.4, 0.6], { ground: 2.4 });
       put('anak', { expr: 'sleepy', R: 'hang', L: 'hang', look: 0.2 }, [34.6, 0, 0.6], { s: 0.92 });
       break;
     case 9: // talang nyambung toren bocor — reveal
-      put('pakrt', { pose: 'sit', expr: 'shock', R: 'point', L: 'mouth', look: 0.7, headTilt: -5 }, [30.7, 2.55, 0.15], { ground: 2.55 });
+      put('pakrt', { pose: 'sit', expr: 'shock', R: 'point', L: 'mouth', look: 0.7, headTilt: -5 }, [31.8, 2.4, 0.6], { ground: 2.4 });
       put('wati', { expr: 'sleepy', R: 'hang', L: 'hang', look: 0.1 }, [29.9, 0, -3.4]);
       break;
     case 10: // Wati kaget lalu tertawa
