@@ -330,7 +330,7 @@ rumah(-3.4, -7.6, 5.6, 4.8, 3.3, MAT.dindingHijau, MAT.genteng, 0.03, { teras: t
 rumah(3.6, -7.8, 5.8, 4.8, 3.5, MAT.dindingBiru, MAT.genteng, -0.03, { teras: true });
 rumah(-8.6, -7.9, 4.6, 4.4, 3.0, MAT.dindingPutih, MAT.gentengBiru, 0, {});
 { // warung kecil
-  const g = new THREE.Group(); g.position.set(8.6, 0, -4.6); g.rotation.y = -0.12; world.add(g);
+  const g = new THREE.Group(); g.position.set(7.3, 0, -4.6); g.rotation.y = -0.12; world.add(g);
   add(tbox(3.2, 2.5, 2.2, 2), MAT.kayu, 0, 1.25, 0, g);
   const aw = add(box(3.7, 0.09, 1.6), MAT.merah, 0, 2.75, 0.9, g); aw.rotation.x = 0.22;
   add(box(2.7, 0.95, 0.1), MAT.kaca, 0, 1.55, 1.12, g, { cast: false });
@@ -339,8 +339,8 @@ rumah(-8.6, -7.9, 4.6, 4.4, 3.0, MAT.dindingPutih, MAT.gentengBiru, 0, {});
 }
 pohon(-6.4, -3.2, 1.1); pisang(6.2, -3.4, 1.0); jemuran(1.8, -4.8, 0.1);
 potBunga(-1.4, -3.5); potBunga(5.4, -3.3, 1.2); motor(-7.6, 1.8, -0.08); ayam(7.4, 1.4, 1.9);
-sign(['GANG', 'SUKAMAJU'], 1.7, 1.0, -5.9, 2.5, -2.6, world, '#2e6b4f', '#ffffff', '#f2c14e');
-add(cyl(0.06, 0.06, 2.6, 8), MAT.kayuGelap, -5.9, 1.3, -2.68, world);
+sign(['GANG', 'SUKAMAJU'], 1.7, 1.0, -4.4, 2.5, -2.6, world, '#2e6b4f', '#ffffff', '#f2c14e');
+add(cyl(0.06, 0.06, 2.6, 8), MAT.kayuGelap, -4.4, 1.3, -2.68, world);
 // pagar bambu foreground parallax
 for (let x = -9; x <= 9; x += 0.55) if (Math.abs(x) > 2.2) add(cyl(0.045, 0.045, 1.05, 6), MAT.bambu, x, 0.52, 6.4, world, { cast: false });
 
@@ -348,7 +348,7 @@ for (let x = -9; x <= 9; x += 0.55) if (Math.abs(x) > 2.2) add(cyl(0.045, 0.045,
 rumah(13.2, -7.8, 5.8, 4.8, 3.4, MAT.dindingPink, MAT.genteng, 0.02, { teras: true, antena: true });
 rumah(20.6, -8, 5.4, 4.6, 3.2, MAT.dindingKrem, MAT.gentengBiru, -0.04, { teras: true });
 { // pos ronda
-  const g = new THREE.Group(); g.position.set(23.8, 0, -3.6); g.rotation.y = -0.18; world.add(g);
+  const g = new THREE.Group(); g.position.set(20.6, 0, -3.9); g.rotation.y = -0.18; world.add(g);
   add(tbox(2.6, 0.5, 2.0, 2), MAT.kayu, 0, 0.55, 0, g);
   for (const [dx, dz] of [[-1.15, -0.85], [1.15, -0.85], [-1.15, 0.85], [1.15, 0.85]]) add(cyl(0.07, 0.07, 2.6, 8), MAT.kayuGelap, dx, 1.3, dz, g);
   const rf = add(new THREE.ConeGeometry(2.15, 1.05, 4), MAT.genteng, 0, 3.15, 0, g); rf.rotation.y = Math.PI / 4; rf.scale.set(1.15, 1, 0.9);
@@ -386,8 +386,8 @@ pipa([36.2, 4.75, -5.1], [33.9, 4.48, -5.5], 0.055); // pipa toren bocor nyambun
   const gen = add(new THREE.CircleGeometry(0.85, 18), MAT.airMalam, 34.1, 0.03, -4.7, world, { cast: false }); gen.rotation.x = -Math.PI / 2;
   add(cyl(0.24, 0.19, 0.4, 11), MAT.plastikMerah, 34.1, 0.2, -4.55, world);
 }
-const beam = add(new THREE.ConeGeometry(1.15, 5.2, 18, 1, true),
-  new THREE.MeshBasicMaterial({ color: 0xffe9a8, transparent: true, opacity: 0.30, depthWrite: false, side: THREE.DoubleSide, fog: false }), 30.6, 2.2, -1.9, world, { cast: false });
+const beam = add(new THREE.ConeGeometry(0.55, 3.4, 18, 1, true),
+  new THREE.MeshBasicMaterial({ color: 0xffe9a8, transparent: true, opacity: 0.16, depthWrite: false, side: THREE.DoubleSide, fog: false }), 30.2, 2.5, -0.4, world, { cast: false });
 beam.rotation.z = 1.15; beam.rotation.x = 0.25; beam.userData.ndSkip = true; beam.visible = false;
 pisang(27.4, -3.6, 1.0); potBunga(33.8, -3.2); jemuran(35.2, -5.2, 0.3); ayam(28.4, 1.2, 0.4);
 
