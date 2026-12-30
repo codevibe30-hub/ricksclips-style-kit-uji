@@ -116,7 +116,7 @@ export const actorsAt = (f, T) => {
   const put = (who, o, pos, extra) => out.push(A(T, who, { seed: who.length * 3 + i, blink: blinkAt(f, who.length + i), ...o }, pos, extra));
   switch (i) {
     case 0: // hook: Wati jualan air hujan
-      put('wati', { expr: 'grin', R: { a: 'point', b: 'wave', t: q(ramp(f, SENT[0] + 60, SENT[0] + 85)) }, L: 'hip', look: 0.4, headTilt: sway(f, 1) }, [-33.9, bob(f, 1), -0.3]);
+      put('wati', { expr: 'grin', R: { a: 'point', b: 'wave', t: q(ramp(f, SENT[0] + 60, SENT[0] + 85)) }, L: 'hip', look: 0.4, headTilt: sway(f, 1) }, [-33.3, bob(f, 1), -0.3]);
       put('ibu1', { expr: f > SENT[0] + 70 ? 'shock' : 'smile', R: 'holdUp', propR: 'coin', L: 'hang', look: -0.5 }, [-30.9, 0, 0.1]);
       put('anak', { expr: 'grin', R: 'wave', L: 'hang', look: -0.3 }, [-31.8, bob(f, 5, 0.05), 1.0], { s: 0.92 });
       put('bapak1', { expr: 'neutral', L: 'hip', R: 'hang', look: 0.3 }, [-29.7, 0, -1.6]);
